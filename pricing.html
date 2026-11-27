@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chromelite Pricing Schedule</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="chromelite.css">
+
+    <!-- Internal CSS for Printing -->
+    <style>
+        @media print {
+
+            body * {
+                visibility: hidden;
+            }
+
+            .pricing-table,
+            .pricing-table * {
+                visibility: visible;
+            }
+
+            .pricing-table {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+            }
+
+            .pricing-table table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+
+            .pricing-table th,
+            .pricing-table td {
+                border: 1px solid black;
+                padding: 10px;
+            }
+
+            .pricing-table th {
+                background: white !important;
+                color: black !important;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <img src="chromelite-logo.png"
+             alt="Chromelite Technologies Logo"
+             style="width:180px;">
+
+        <h1>Chromelite Technologies Limited</h1>
+
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="pricing.html">Pricing</a>
+    </nav>
+
+    <!-- Pricing Schedule -->
+    <section class="pricing-table">
+
+        <h2>Company Pricing Schedule</h2>
+
+        <p class="pricing-intro">
+            Below is the list of products and their respective prices.
+        </p>
+
+        <table>
+
+            <!-- Table Heading -->
+            <thead>
+                <tr>
+                    <th>Item No.</th>
+                    <th>Category</th>
+                    <th>Product Description</th>
+                    <th>Unit Price (UGX)</th>
+                    <th>Qty</th>
+                    <th>Total (UGX)</th>
+                </tr>
+            </thead>
+
+            <!-- Product Details -->
+            <tbody>
+
+                <!-- Branded Stationery -->
+                <tr>
+                    <td>1</td>
+                    <td rowspan="3">Branded Stationery</td>
+                    <td>Branded Letterheads</td>
+                    <td>500</td>
+                    <td>500</td>
+                    <td>250,000</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Business Cards</td>
+                    <td>300</td>
+                    <td>1,000</td>
+                    <td>300,000</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Branded Envelopes</td>
+                    <td>400</td>
+                    <td>500</td>
+                    <td>200,000</td>
+                </tr>
+
+                <!-- Event Materials -->
+                <tr>
+                    <td>4</td>
+                    <td rowspan="3">Event Materials</td>
+                    <td>Event Banners</td>
+                    <td>45,000</td>
+                    <td>10</td>
+                    <td>450,000</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Pull-up Banners</td>
+                    <td>180,000</td>
+                    <td>5</td>
+                    <td>900,000</td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>Event Flyers</td>
+                    <td>250</td>
+                    <td>2,000</td>
+                    <td>500,000</td>
+                </tr>
+
+                <!-- Branded Apparel -->
+                <tr>
+                    <td>7</td>
+                    <td rowspan="3">Branded Apparel</td>
+                    <td>Branded Polo Shirts</td>
+                    <td>35,000</td>
+                    <td>50</td>
+                    <td>1,750,000</td>
+                </tr>
+
+                <tr>
+                    <td>8</td>
+                    <td>Branded T-Shirts</td>
+                    <td>25,000</td>
+                    <td>60</td>
+                    <td>1,500,000</td>
+                </tr>
+
+                <tr>
+                    <td>9</td>
+                    <td>Branded Caps</td>
+                    <td>18,000</td>
+                    <td>40</td>
+                    <td>720,000</td>
+                </tr>
+
+            </tbody>
+
+            <!-- Financial Summary -->
+            <tfoot>
+
+                <tr>
+                    <td colspan="5">Subtotal</td>
+                    <td>6,570,000</td>
+                </tr>
+
+                <tr>
+                    <td colspan="5">VAT @ 18%</td>
+                    <td>1,182,600</td>
+                </tr>
+
+                <tr>
+                    <td colspan="5">Grand Total</td>
+                    <td>7,752,600</td>
+                </tr>
+
+            </tfoot>
+
+        </table>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <h3>Chromelite Technologies Limited</h3>
+
+        <p>Address: Grand City Complex, Naalya, Kampala</p>
+        <p>Phone: +256 700 000 000</p>
+        <p>Email: info@chromelite.co.ug</p>
+
+        <p>&copy; 2026 Chromelite Technologies Limited.
+           All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    color: #003153;
+    margin-top: 10px;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #003153;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 25px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #FF6600;
+}
+
+/* Introduction Section */
+.intro {
+    text-align: center;
+    padding: 40px 25px;
+    background-color: white;
+}
+
+.intro h2 {
+    color: #003153;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Why Choose Section */
+.why-choose {
+    padding: 40px 25px;
+    text-align: center;
+}
+
+.why-choose h2 {
+    color: #003153;
+    margin-bottom: 30px;
+}
+
+/* Product Cards */
+.product-container {
+    text-align: center;
+}
+
+.product-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-height: 210px;
+    background-color: white;
+    border: 2px solid #003153;
+    border-top: 5px solid #FF6600;
+    border-radius: 8px;
+    padding: 25px;
+    margin: 10px 1%;
+    text-align: left;
+}
+
+.product-card h3 {
+    color: #003153;
+    margin-bottom: 15px;
+}
+
+.product-card p {
+    font-size: 15px;
+}
+
+.product-card:hover {
+    border-color: #FF6600;
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Pricing Section */
+.pricing-table {
+    padding: 40px 25px;
+    background-color: white;
+    text-align: center;
+}
+
+.pricing-table h2 {
+    color: #003153;
+    margin-bottom: 10px;
+}
+
+.pricing-intro {
+    margin-bottom: 20px;
+}
+
+/* Pricing Table */
+.pricing-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.pricing-table th {
+    background-color: #003153;
+    color: white;
+    padding: 14px;
+}
+
+.pricing-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+}
+
+.pricing-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Table Footer */
+.pricing-table tfoot {
+    font-weight: bold;
+    background-color: #fff0e6;
+    color: #003153;
+}
+
+.pricing-table tfoot td {
+    border: 1px solid #003153;
+    padding: 14px;
+}
+
+/* Footer */
+.footer {
+    background-color: #003153;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer h3 {
+    color: #FF6600;
+    margin-bottom: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .product-card {
+        width: 90%;
+        display: block;
+        margin: 15px auto;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .navbar a {
+        margin: 0 10px;
+    }
+
+    .pricing-table {
+        overflow-x: auto;
+    }
+
+    .pricing-table table {
+        min-width: 750px;
+    }
+}
